@@ -50,7 +50,7 @@
         "i18next-http-backend": "3.0.6",
         "mediabunny": "1.44.1",
         "playcanvas": "2.18.1",
-        "postcss": "8.5.14",
+        "postcss": "8.5.25",
         "rollup": "4.60.3",
         "rollup-plugin-scss": "4.0.1",
         "sass": "1.99.0",
